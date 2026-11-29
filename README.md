@@ -73,6 +73,7 @@ If it lists your tools, the page is ready for this list. For plain forms, add `t
 
 ## Developer platforms and docs
 
+- [AgenticSystemCore](https://agenticsystemcore.com/) - Site of an open specification, published as a typed knowledge graph; agents can search and read its items, list an item's typed links and check a selection of items.
 - [Astronomer](https://www.astronomer.io/) - Managed Apache Airflow platform; agents can open the docs, book a demo and navigate the site.
 - [Chainstack](https://chainstack.com/) - Blockchain infrastructure provider; agents can fetch site info and search its content.
 - [Cloudflare Developer Docs: WebMCP](https://developers.cloudflare.com/browser-run/features/webmcp/) - Cloudflare docs page about WebMCP in Browser Run; agents can search the docs.
