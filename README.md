@@ -66,6 +66,7 @@ If it lists your tools, the page is ready for this list. For plain forms, add `t
 - [ConversorSEPA](https://www.conversorsepa.es/utilidades) - Free SEPA utilities in Spanish; agents can validate IBANs and SEPA direct debit XML, generate IBANs, SEPA creditor identifiers and GiroCodes, and search the SEPA help center.
 - [Corpus](https://corpuslaw.us/) - Company formation in all 50 US states; agents can draft a formation application and search state and local requirements.
 - [CorpusIQ](https://www.corpusiq.io/) - Business intelligence over company data spread across separate tools; agents can look up product details and check which business tools it connects to.
+- [GenerateSEPA](https://www.generatesepa.com/utilities) - Free SEPA tools; agents can validate IBANs and SEPA direct debit XML, generate IBANs, SEPA creditor identifiers and GiroCodes, and search the SEPA help center.
 - [Himalayas](https://himalayas.app/) - Remote job board; agents can search for remote jobs, view job details and look up companies.
 - [Independent Insurance Agencies](https://independentinsuranceagencies.com/) - Directory of independent insurance agency offices in the US; agents can search offices by place and find and read state and town pages.
 - [Settled Estate](https://settledestate.com/webmcp/) - Browser tools to search estate guidance and compare options for online wills.
