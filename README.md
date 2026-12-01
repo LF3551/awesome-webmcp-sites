@@ -180,6 +180,7 @@ If it lists your tools, the page is ready for this list. For plain forms, add `t
 - [WebMCP Challenge](https://webmcp-challenge.examples.workers.dev/) - Build and test WebMCP apps on Cloudflare for the OpenAI WebMCP Hackathon.
 - [WebMCP Excalidraw Demo](https://shidh.in/demo/webmcp-excalidraw/) - Agents generate and validate Mermaid diagrams for Excalidraw.
 - [WebMCP Flow](https://webmcp-flow.vercel.app/) - Flow diagram editor where agents add nodes and edges.
+- [WebMCP Interactive Playground](https://raghav453.github.io/webmcp-interactive-playground/) - Explore fictional catalogue, documentation and availability tools, and prepare support drafts for local human review.
 - [WebMCP Playground](https://webmcp.sh/) - Playground built on PGlite where agents navigate and read context.
 - [WebMCP Store Demo](https://andreinwald.github.io/webmcp-demo/) - Demo shop where agents list store items, add them to the cart and show the cart.
 - [WebMCP Travel](https://travel-demo.bandarra.me/) - Flight search demo with a searchFlights tool.
