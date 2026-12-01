@@ -114,6 +114,7 @@ If it lists your tools, the page is ready for this list. For plain forms, add `t
 - [Stacktr](https://stacktr.ee/) - Sends reports, audits and proposals as private pages; agents can publish HTML.
 - [Timeline Studio](https://video-editor.ai-creator.top/) - Timeline-based video editor with AI voiceovers and captions; agents can inspect and edit tracks.
 - [Toban](https://toban.app/) - Free duty-roster app in Japanese; agents can list schedules and current assignments.
+- [TypeMatchup](https://www.typematchup.org/) - Calculate Pokémon type effectiveness, check a single or dual type’s weaknesses and resistances, and list all 18 types.
 - [WebConverter](https://webconverter.app/webmcp.html) - File converter run as a WebMCP server: agents can convert images and combine them into PDFs.
 
 ## Agent readiness and WebMCP tooling
