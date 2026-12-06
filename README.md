@@ -126,6 +126,7 @@ If it lists your tools, the page is ready for this list. For plain forms, add `t
 - [Known Good WebMCP Checker](https://knowngood.sh/verify/webmcp) - Checks whether a website declares WebMCP tools and whether any tool registers when the page loads.
 - [Latch](https://latch.tools/) - Turns a site's buttons, search and forms into actions for AI agents with one line of code.
 - [LightSite](https://www.lightsite.ai/blog/what-is-google-webmcp-and-what-it-means-for-marketers) - Explains Google WebMCP and exposes business facts and product search to agents.
+- [ProofOfCite](https://proofofcite.com/) - Live AI crawler, Cloudflare WAF 403, raw HTML, and /llms.txt diagnostic probe; agents can scan any public domain for crawler access and readability.
 - [SCVD General Store](https://scvd.store/) - Evidence observatory for agentic commerce; agents can check A2A cards and purchase endpoints.
 - [Signett](https://www.signett.ai/) - Agent-interface tooling for exposing and verifying product capabilities.
 - [Site Passport](https://sitepassport.org/) - Free check of whether a website is ready for AI agents.
