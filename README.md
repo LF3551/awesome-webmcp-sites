@@ -190,6 +190,7 @@ If it lists your tools, the page is ready for this list. For plain forms, add `t
 - [Webroom](https://webroom.openai.chatgpt.site/) - Private browser photo editor with manual controls that agents can drive.
 - [WordPress Playground](https://playground.wordpress.net/) - WordPress running in the browser; agents can execute PHP and send requests.
 - [WSG WebMCP Experiment](https://mgifford.github.io/wsg-webmcp-experiment/) - Web Sustainability Guidelines experiment; agents can search guidelines and success criteria.
+- [Try WebMCP by MergeSafe](https://mergesafe.dev/try-webmcp/) - Interactive hotel booking playground where agents can search hotels, check room availability and manage simulated reservations through six WebMCP tools.
 
 ## FAQ
 
