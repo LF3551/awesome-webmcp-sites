@@ -44,3 +44,4 @@ npx awesome-lint
 ```
 
 To try the browser check yourself: `npx playwright-core install chromium && node .github/scripts/detect.mjs https://your-site.example/`.
+
