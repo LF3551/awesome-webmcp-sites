@@ -51,6 +51,7 @@ If it lists your tools, the page is ready for this list. For plain forms, add `t
 - [Kith](https://www.kith.com/) - Fashion and lifestyle store; agents can search the catalog, browse the store and read product details.
 - [Reebok](https://www.reebok.com/) - Athletic shoes and apparel; agents can search the catalog and browse the store.
 - [Rothy's](https://rothys.com/) - Shoes and bags store; agents can search the catalog, browse the store and read product details.
+- [Send Christmas Postcard](https://sendchristmaspostcard.com/) - Agents can pick a design, quote and prepare real paper Christmas postcards, and get a checkout link.
 
 ## Travel, events and local services
 
