@@ -108,7 +108,8 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 ## Developer platforms and docs
 
 - [AgenticSystemCore](https://agenticsystemcore.com/) - Site of an open specification, published as a typed knowledge graph; agents can search and read its items, list an item's typed links and check a selection of items.
-- [Astronomer](https://www.astronomer.io/) - Managed Apache Airflow platform; agents can open the docs, book a demo and navigate the site. - [Awesome Open\* Catalog](https://awesomeopen.github.io/awesome-open/) - Catalog of software named Open; agents can search, inspect, arrange and compare projects and read the list's sections and items.
+- [Astronomer](https://www.astronomer.io/) - Managed Apache Airflow platform; agents can open the docs, book a demo and navigate the site.
+- [Awesome Open\* Catalog](https://awesomeopen.github.io/awesome-open/) - Catalog of software named Open; agents can search, inspect, arrange and compare projects and read the list's sections and items.
 - [Chainstack](https://chainstack.com/) - Blockchain infrastructure provider; agents can fetch site info and search its content.
 - [Cloudflare Developer Docs: WebMCP](https://developers.cloudflare.com/browser-run/features/webmcp/) - Cloudflare docs page about WebMCP in Browser Run; agents can search the docs.
 - [Customer.io](https://customer.io/) - Customer engagement platform; agents can open product pages and start a free trial.
