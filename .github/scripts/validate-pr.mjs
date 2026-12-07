@@ -69,7 +69,7 @@ export function detectionChecks(d) {
 
 // Offered to a site whose entry passed: a badge for its README or footer, linking back to the list.
 export const BADGE_MARKDOWN = '[![Listed on Awesome WebMCP Sites](https://img.shields.io/badge/Listed_on-Awesome_WebMCP_Sites-0b6e4f)](https://github.com/LF3551/awesome-webmcp-sites)';
-const BADGE_NOTE = `Once it is merged, you can show that your site is listed:\n\n\`\`\`markdown\n${BADGE_MARKDOWN}\n\`\`\``;
+const BADGE_NOTE = `Thanks for adding your site! If the list is useful to you, a star on the repository helps other agent builders find it, and you can follow [@LF3551](https://github.com/LF3551) for new lists.\n\nOnce it is merged, you can show that your site is listed:\n\n\`\`\`markdown\n${BADGE_MARKDOWN}\n\`\`\``;
 
 async function gh(path) {
   const res = await fetch(`https://api.github.com${path}`, {
