@@ -67,6 +67,10 @@ export function detectionChecks(d) {
   ];
 }
 
+// Offered to a site whose entry passed: a badge for its README or footer, linking back to the list.
+export const BADGE_MARKDOWN = '[![Listed on Awesome WebMCP Sites](https://img.shields.io/badge/Listed_on-Awesome_WebMCP_Sites-0b6e4f)](https://github.com/LF3551/awesome-webmcp-sites)';
+const BADGE_NOTE = `Once it is merged, you can show that your site is listed:\n\n\`\`\`markdown\n${BADGE_MARKDOWN}\n\`\`\``;
+
 async function gh(path) {
   const res = await fetch(`https://api.github.com${path}`, {
     headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}`, Accept: 'application/vnd.github+json', 'User-Agent': 'awesome-webmcp-sites-bot' },
@@ -113,7 +117,7 @@ function finalize() {
   const ok = checks.every((c) => c.ok);
   const rows = checks.map((c) => `| ${c.ok ? 'Pass' : 'Fail'} | ${c.label} |`).join('\n');
   const verdict = ok
-    ? 'All checks passed. This pull request will be merged automatically once the required CI checks are green.'
+    ? `All checks passed. This pull request will be merged automatically once the required CI checks are green.\n\n${BADGE_NOTE}`
     : 'Some checks need attention. Fix the failed rows and push again, or wait for the maintainer to review it manually.';
   writeFileSync('report.md', `Automated entry check\n\n| Result | Check |\n| --- | --- |\n${rows}\n\n${verdict}\n`);
   out('ok', ok);
