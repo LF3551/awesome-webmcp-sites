@@ -174,6 +174,7 @@ If it lists your tools, the page is ready for this list. For plain forms, add `t
 - [simple-webmcp](https://emingure.github.io/simple-webmcp/demo/) - Small shop demo where agents search products and manage a cart.
 - [Sunday Table](https://sundaytable.openai.chatgpt.site/) - Weekly meal planner where agents manage meal slots, recipes and groceries.
 - [The Crossword Desk](https://crossword-desk-studio.openai.chatgpt.site/) - Crossword designer where agents set the puzzle title and add word candidates.
+- [Try WebMCP by MergeSafe](https://mergesafe.dev/try-webmcp/) - Interactive hotel booking playground where agents can search hotels, check room availability and manage simulated reservations through six WebMCP tools.
 - [Turnfeed](https://turnfeed.theodornengoy.chatgpt.site/) - Social feed with ChatGPT sign-in, hosted on ChatGPT Sites.
 - [Verdant Market](https://verdant-market-grocery.openai.chatgpt.site/#home) - Neighborhood grocery demo where agents list departments and search products.
 - [WanderNote](https://wandernote.openai.chatgpt.site/) - Travel planner where agents read and set trip details.
@@ -190,7 +191,6 @@ If it lists your tools, the page is ready for this list. For plain forms, add `t
 - [Webroom](https://webroom.openai.chatgpt.site/) - Private browser photo editor with manual controls that agents can drive.
 - [WordPress Playground](https://playground.wordpress.net/) - WordPress running in the browser; agents can execute PHP and send requests.
 - [WSG WebMCP Experiment](https://mgifford.github.io/wsg-webmcp-experiment/) - Web Sustainability Guidelines experiment; agents can search guidelines and success criteria.
-- [Try WebMCP by MergeSafe](https://mergesafe.dev/try-webmcp/) - Interactive hotel booking playground where agents can search hotels, check room availability and manage simulated reservations through six WebMCP tools.
 
 ## FAQ
 
