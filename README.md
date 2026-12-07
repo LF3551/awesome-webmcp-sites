@@ -99,6 +99,7 @@ If it lists your tools, the page is ready for this list. For plain forms, add `t
 - [Archipelago](https://warrenperez.com/en/archipelago/) - Maps a Notion workspace for free; agents can read service details and output.
 - [Cloud and DevSecOps Tools](https://www.alekseialeinikov.com/en/tools) - Free cloud and security tools: agents can check a GCP IAM policy, pick compute or a database, explain or convert cron expressions, analyze a JWT and search the blog.
 - [Cocktail](https://cocktail.glass/) - Browse 500 cocktail recipes by ingredient, glass or category; agents can search and fetch recipes.
+- [Craft Quantities](https://craftquantities.com/developers/webmcp/) - Free construction quantity calculators with about 200 tools; agents can run calculators and look up formulas.
 - [Image to SVG Converter](https://botmonster.com/image2svg/) - Converts PNG, JPEG and WebP images to SVG in the browser; agents can query site capabilities and blog posts.
 - [JSON-stat WebMCP Explorer](https://jsonstat.com/webmcp/?url=https%3A%2F%2Fjson-stat.org%2Fsamples%2Fcollection.json) - Explore JSON-stat endpoints; agents can fetch datasets, inspect metadata and change the view.
 - [K12 Academics Lesson Plans](https://lessonplans.k12academics.com/) - Library of 3,000 free PreK-12 lesson plans; agents can search by subject, grade and keyword, and fetch the flashcards and practice quiz for any lesson.
