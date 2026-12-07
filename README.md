@@ -4,9 +4,11 @@ Live websites that expose tools to AI agents with WebMCP, each one verified in a
 
 ![Verified sites](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Flf3551.github.io%2Fawesome-webmcp-sites%2Fsites.json&query=%24.verified&label=verified%20sites&color=0b6e4f) ![WebMCP tools](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Flf3551.github.io%2Fawesome-webmcp-sites%2Fsites.json&query=%24.toolCount&label=WebMCP%20tools&color=0b6e4f) [![Verify and publish](https://github.com/LF3551/awesome-webmcp-sites/actions/workflows/publish.yml/badge.svg)](https://github.com/LF3551/awesome-webmcp-sites/actions/workflows/publish.yml)
 
+⭐ If this list saves you time, star it: stars help other people find it. For the maintainer's other lists and new ones, [follow @LF3551](https://github.com/LF3551).
+
 [WebMCP](https://github.com/webmachinelearning/webmcp) is a proposed web standard that lets a page register tools for AI agents: a name, a description, a JSON Schema and a function. An agent calls `search_products` instead of guessing which button to click. This list collects real sites that already do it, so you can see what good tools look like and test your agent against them.
 
-**[Search the sites and every tool they expose](https://lf3551.github.io/awesome-webmcp-sites/)**, or take them all as [sites.json](https://lf3551.github.io/awesome-webmcp-sites/sites.json). If the list helps you, a star helps others find it.
+**[Search the sites and every tool they expose](https://lf3551.github.io/awesome-webmcp-sites/)**, or take them all as [sites.json](https://lf3551.github.io/awesome-webmcp-sites/sites.json).
 
 ## Contents
 
@@ -248,4 +250,4 @@ Open a pull request that adds one line to the right section. The contributing gu
 
 Contributions are welcome. Read the [contribution guidelines](CONTRIBUTING.md) first.
 
-More lists by the same maintainer: [Awesome GCP](https://github.com/LF3551/awesome-gcp) and [Awesome WireGuard](https://github.com/LF3551/awesome-wireguard). Maintained by [Aleksei Aleinikov](https://www.alekseialeinikov.com); follow [@LF3551](https://github.com/LF3551) to see new ones.
+More lists by the same maintainer: [Awesome GCP](https://github.com/LF3551/awesome-gcp) and [Awesome WireGuard](https://github.com/LF3551/awesome-wireguard). Maintained by [Aleksei Aleinikov](https://www.alekseialeinikov.com).
