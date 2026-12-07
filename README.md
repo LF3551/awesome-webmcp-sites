@@ -248,3 +248,5 @@ Open a pull request that adds one line to the right section. The contributing gu
 ## Contributing
 
 Contributions are welcome. Read the [contribution guidelines](CONTRIBUTING.md) first.
+
+More lists by the same maintainer: [Awesome GCP](https://github.com/LF3551/awesome-gcp) and [Awesome WireGuard](https://github.com/LF3551/awesome-wireguard). Follow [@LF3551](https://github.com/LF3551) to see new ones.
