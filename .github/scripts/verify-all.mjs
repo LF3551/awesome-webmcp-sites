@@ -3,6 +3,7 @@ import { readFileSync, writeFileSync, appendFileSync } from 'node:fs';
 import { chromium } from 'playwright-core';
 import { detectWith, launchOptions } from './detect.mjs';
 import { parseEntries } from './readme.mjs';
+import { MANUAL_CHECKS } from './manual-checks.mjs';
 
 const entries = parseEntries(readFileSync('README.md', 'utf8')).filter((e) => !['Contents', 'FAQ'].includes(e.section)).slice(0, Number(process.env.VERIFY_LIMIT) || undefined);
 const browser = await chromium.launch(launchOptions());
@@ -45,7 +46,7 @@ const dataset = {
 };
 writeFileSync(process.env.SITES_JSON || 'sites.json', `${JSON.stringify(dataset, null, 2)}\n`);
 
-const failed = results.filter((x) => !x.result.ok).sort((a, b) => a.entry.name.localeCompare(b.entry.name));
+const failed = results.filter((x) => !x.result.ok && !MANUAL_CHECKS[x.entry.url]).sort((a, b) => a.entry.name.localeCompare(b.entry.name));
 const lines = failed.map((x) => `- [${x.entry.name}](${x.entry.url}) - ${x.result.error || `HTTP ${x.result.status}, no WebMCP tools registered on load`}`);
 writeFileSync('report.md', `${failed.length} of ${entries.length} listed sites did not register WebMCP tools on load in this run. Check each one and remove or fix the entry.\n\n${lines.join('\n')}\n`);
 if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `failed=${failed.length}\n`);

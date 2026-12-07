@@ -32,12 +32,24 @@ const SHIM = `(() => {
   const define = (target) => { try { Object.defineProperty(target, 'modelContext', { value: mc, configurable: true }); } catch (e) {} };
   define(document);
   define(navigator);
+  // WebMCP is the policy-controlled feature "tools" (an origin trial in Chrome); sites check
+  // allowsFeature('tools') before registering. A browser with WebMCP allows it.
+  for (const key of ['permissionsPolicy', 'featurePolicy']) {
+    try {
+      const policy = document[key];
+      if (!policy || typeof policy.allowsFeature !== 'function') continue;
+      const allows = policy.allowsFeature.bind(policy);
+      Object.defineProperty(policy, 'allowsFeature', { value: (feature, ...rest) => feature === 'tools' || allows(feature, ...rest), configurable: true });
+    } catch (e) {}
+  }
   window.__webmcpCaptured = captured;
 })();`;
 
 export function launchOptions() {
   const executablePath = process.env.CHROME_PATH || undefined;
-  return { headless: true, ...(executablePath ? { executablePath } : {}) };
+  // Software WebGPU (SwiftShader): some sites start their app, and register tools, only with WebGPU.
+  const args = ['--enable-unsafe-webgpu', '--enable-features=Vulkan,WebGPUService', '--use-angle=swiftshader', '--use-webgpu-adapter=swiftshader', '--ignore-gpu-blocklist'];
+  return { headless: true, args, ...(executablePath ? { executablePath } : {}) };
 }
 
 export async function detectWith(browser, url) {
