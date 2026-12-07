@@ -107,7 +107,7 @@ export function renderPage(data) {
 </main>
 
 <footer class="wrap foot">
-  <p>Built from <a href="${REPO}">the list on GitHub</a> and <a href="sites.json">its dataset</a> (MIT license). This page registers WebMCP tools too: <code>search_sites</code>, <code>get_site</code> and <code>list_sections</code>.</p>
+  <p>Maintained by <a href="https://www.alekseialeinikov.com">Aleksei Aleinikov</a>. Built from <a href="${REPO}">the list on GitHub</a> and <a href="sites.json">its dataset</a> (MIT license). This page registers WebMCP tools too: <code>search_sites</code>, <code>get_site</code> and <code>list_sections</code>.</p>
 </footer>
 <script src="app.js" defer></script>
 </body>

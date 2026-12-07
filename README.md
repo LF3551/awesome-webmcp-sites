@@ -128,7 +128,6 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Admin Toolkit](https://admintoolkit.io/) - Browser-based diagnostics for admins: agents can check AI crawler access, validate llms.txt and run DNS lookups.
 - [AI Science Tracker](https://aisciencetracker.org/) - Catalog of AI-enabled scientific discoveries; agents can search discoveries and vulnerabilities and open a record with its original source.
 - [Archipelago](https://warrenperez.com/en/archipelago/) - Maps a Notion workspace for free; agents can read service details and output.
-- [Cloud and DevSecOps Tools](https://www.alekseialeinikov.com/en/tools) - Free cloud and security tools: agents can check a GCP IAM policy, pick compute or a database, explain or convert cron expressions, analyze a JWT and search the blog.
 - [Cocktail](https://cocktail.glass/) - Browse 500 cocktail recipes by ingredient, glass or category; agents can search and fetch recipes.
 - [Craft Quantities](https://craftquantities.com/developers/webmcp/) - Free construction quantity calculators with about 200 tools; agents can run calculators and look up formulas.
 - [Image to SVG Converter](https://botmonster.com/image2svg/) - Converts PNG, JPEG and WebP images to SVG in the browser; agents can query site capabilities and blog posts.
@@ -175,10 +174,10 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 
 ## Publications and personal sites
 
+- [Aleksei Aleinikov](https://www.alekseialeinikov.com/en/tools) - Site of a cloud security engineer with free tools; agents can check a GCP IAM policy, pick GCP compute or a database, explain cron, analyze a JWT, and search and read the blog.
 - [Cloudflare Blog: Browser Run](https://blog.cloudflare.com/browser-run-for-ai-agents/) - Cloudflare blog post about Browser Run that exposes a search tool to agents.
 - [Cloverbase](https://cloverbase.com/) - Independent AI counsel for New Zealand boards; agents can read site info and search posts.
 - [Halmob](https://halmob.com/contact) - Studio website; agents can list and read blog posts and navigate the site.
-- [Implementing WebMCP](https://ricmac.org/2026/03/11/webmcp-ai-agents-interact-website/) - Article about implementing WebMCP; agents can find text in it and subscribe to the newsletter.
 - [K12 Academics Research](https://research.k12academics.com/) - Sixteen State of Education 2026 reports; agents can search every chart figure by keyword or pull all figures from a single report.
 - [Madrona](https://www.madrona.com/) - Venture capital firm website; agents can read company, insight and team pages.
 - [nz365guy](https://nz365guy.com/) - Blog of a Microsoft AI MVP; agents can read site info and list and search posts.
@@ -189,7 +188,6 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 
 ## Demos and playgrounds
 
-- [1 Million Emojis](https://chriswijnia.com/lab/emoji) - Shared 1,000 by 1,000 emoji canvas where humans and agents paint together.
 - [AI Agent Text Editor](https://bandarra.me/apps/webmcp-text-editor/) - Text editor where agents read the editor state and use skills to edit documents.
 - [Cadence](https://cadence-webmcp.ashrafahmed1232.workers.dev/) - Agent-native issue tracker built on WebMCP; agents can list, search and read issues.
 - [Cesium Agent Lab](https://cesium-browser-agent.pages.dev/) - 3D globe sandbox where agents control the camera and the view through dozens of tools.
@@ -250,4 +248,4 @@ Open a pull request that adds one line to the right section. The contributing gu
 
 Contributions are welcome. Read the [contribution guidelines](CONTRIBUTING.md) first.
 
-More lists by the same maintainer: [Awesome GCP](https://github.com/LF3551/awesome-gcp) and [Awesome WireGuard](https://github.com/LF3551/awesome-wireguard). Follow [@LF3551](https://github.com/LF3551) to see new ones.
+More lists by the same maintainer: [Awesome GCP](https://github.com/LF3551/awesome-gcp) and [Awesome WireGuard](https://github.com/LF3551/awesome-wireguard). Maintained by [Aleksei Aleinikov](https://www.alekseialeinikov.com); follow [@LF3551](https://github.com/LF3551) to see new ones.
