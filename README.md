@@ -107,6 +107,7 @@ If it lists your tools, the page is ready for this list. For plain forms, add `t
 - [K12 Academics Professional Learning](https://pd.k12academics.com/) - Free ready-to-run professional development workshops for teachers; agents can search the catalogue by keyword and topic.
 - [K12 Academics Resource Library](https://tools.k12academics.com/) - Free education guides, toolkits and calculators; agents can search all 81 entries, including the ones the page collapses out of view.
 - [Kakeklar](https://kakeklar.no/?gjester=12&alder=6) - Free children's birthday calculator; agents can plan a party and get a shopping list.
+- [NotADevBlog](https://notadevblog.com/) - Browser tools for dates, time zones, cron, hashes, IBAN, JSON Schema and certificates; agents can find a function for a task and run it.
 - [QR Code Crafter](https://qrcodecrafter.com/) - Free static QR codes without an account; agents can generate verified and bulk QR codes.
 - [RemplirPDF](https://remplirpdf.fr/) - French rental document templates such as leases and rent receipts; agents can list the templates and open one in the online editor to fill it.
 - [Scholar Sidekick](https://scholar-sidekick.com/integrations/webmcp) - Seven citation tools: agents can verify citations and audit bibliographies.
