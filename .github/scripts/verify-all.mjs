@@ -20,6 +20,31 @@ async function worker() {
 await Promise.all(Array.from({ length: 4 }, worker));
 await browser.close();
 
+// The open dataset: every listed site with the tools it registered on load in this run.
+results.sort((a, b) => a.entry.index - b.entry.index);
+const sites = results.map(({ entry, result }) => ({
+  name: entry.name,
+  url: entry.url,
+  section: entry.section,
+  description: entry.desc,
+  verified: result.ok,
+  tools: [
+    ...result.tools.map((t) => ({ name: t.name, description: t.description, kind: 'script' })),
+    ...result.forms.map((f) => ({ name: f.name, description: f.description, kind: 'form' })),
+  ],
+}));
+const sections = [...new Set(entries.map((e) => e.section))];
+const dataset = {
+  source: 'https://github.com/LF3551/awesome-webmcp-sites',
+  checkedAt: new Date().toISOString(),
+  count: sites.length,
+  verified: sites.filter((s) => s.verified).length,
+  toolCount: sites.reduce((n, s) => n + s.tools.length, 0),
+  sections,
+  sites,
+};
+writeFileSync(process.env.SITES_JSON || 'sites.json', `${JSON.stringify(dataset, null, 2)}\n`);
+
 const failed = results.filter((x) => !x.result.ok).sort((a, b) => a.entry.name.localeCompare(b.entry.name));
 const lines = failed.map((x) => `- [${x.entry.name}](${x.entry.url}) - ${x.result.error || `HTTP ${x.result.status}, no WebMCP tools registered on load`}`);
 writeFileSync('report.md', `${failed.length} of ${entries.length} listed sites did not register WebMCP tools on load in this run. Check each one and remove or fix the entry.\n\n${lines.join('\n')}\n`);

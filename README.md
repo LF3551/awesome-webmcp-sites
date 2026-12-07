@@ -2,16 +2,17 @@
 
 Live websites that expose tools to AI agents with WebMCP, each one verified in a real browser and re-checked every week.
 
-[![Verify listed sites](https://github.com/LF3551/awesome-webmcp-sites/actions/workflows/verify.yml/badge.svg)](https://github.com/LF3551/awesome-webmcp-sites/actions/workflows/verify.yml)
-
-124 sites, updated on 2026-11-27.
+![Verified sites](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Flf3551.github.io%2Fawesome-webmcp-sites%2Fsites.json&query=%24.verified&label=verified%20sites&color=0b6e4f) ![WebMCP tools](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Flf3551.github.io%2Fawesome-webmcp-sites%2Fsites.json&query=%24.toolCount&label=WebMCP%20tools&color=0b6e4f) [![Verify and publish](https://github.com/LF3551/awesome-webmcp-sites/actions/workflows/publish.yml/badge.svg)](https://github.com/LF3551/awesome-webmcp-sites/actions/workflows/publish.yml)
 
 [WebMCP](https://github.com/webmachinelearning/webmcp) is a proposed web standard that lets a page register tools for AI agents: a name, a description, a JSON Schema and a function. An agent calls `search_products` instead of guessing which button to click. This list collects real sites that already do it, so you can see what good tools look like and test your agent against them.
+
+**[Search the sites and every tool they expose](https://lf3551.github.io/awesome-webmcp-sites/)**, or take them all as [sites.json](https://lf3551.github.io/awesome-webmcp-sites/sites.json). If the list helps you, a star helps others find it.
 
 ## Contents
 
 - [Why list your site](#why-list-your-site)
 - [Check your site](#check-your-site)
+- [Use the data](#use-the-data)
 - [Online shops and brands](#online-shops-and-brands)
 - [Travel, events and local services](#travel-events-and-local-services)
 - [Finance, jobs and business](#finance-jobs-and-business)
@@ -27,6 +28,13 @@ Live websites that expose tools to AI agents with WebMCP, each one verified in a
 - Developers building and testing agents look for live sites with real tools.
 - A pull request with one line is merged automatically within minutes when the check passes.
 - The weekly check tells you if your tools stop registering.
+- Your tools appear in the searchable list and in the dataset that agent builders test with.
+
+Once listed, you can show it:
+
+```markdown
+[![Listed on Awesome WebMCP Sites](https://img.shields.io/badge/Listed_on-Awesome_WebMCP_Sites-0b6e4f)](https://github.com/LF3551/awesome-webmcp-sites)
+```
 
 ## Check your site
 
@@ -36,7 +44,29 @@ Open your page in Chrome with WebMCP enabled and run this in the console:
 await document.modelContext.getTools();
 ```
 
-If it lists your tools, the page is ready for this list. For plain forms, add `toolname` and `tooldescription` attributes to the `<form>`. Tools must register when the page loads: a tool that appears only after a click is not detected. Add your site with a one-line pull request; the steps are in the contributing guide.
+A tool is a name, a description, a JSON Schema for its input and a function:
+
+```js
+document.modelContext?.registerTool({
+  name: 'search_products',
+  description: 'Search the catalog by keywords. Returns product names, prices and links.',
+  inputSchema: { type: 'object', properties: { query: { type: 'string' } }, required: ['query'] },
+  execute: async ({ query }) => searchProducts(query),
+});
+```
+
+If `getTools()` lists your tools, the page is ready for this list. For plain forms, add `toolname` and `tooldescription` attributes to the `<form>`. Tools must register when the page loads: a tool that appears only after a click is not detected. Add your site with a one-line pull request; the steps are in the contributing guide.
+
+## Use the data
+
+Every week each listed site is opened in a browser and the tools it registers on load are recorded: the name, the description, and whether the tool comes from JavaScript or an HTML form. The result is published as `sites.json`, so you can test an agent against real tools, compare how sites describe them, or build on the list.
+
+```js
+const { sites } = await (await fetch('https://lf3551.github.io/awesome-webmcp-sites/sites.json')).json();
+const carts = sites.filter((site) => site.tools.some((tool) => tool.name === 'get_cart'));
+```
+
+The searchable list is built from the same data, and registers WebMCP tools of its own: an agent can call `search_sites`, `get_site` and `list_sections`.
 
 ## Online shops and brands
 
@@ -201,7 +231,7 @@ If it lists your tools, the page is ready for this list. For plain forms, add `t
 
 ### How sites are verified
 
-A browser opens the page with a small shim for `document.modelContext` installed before any script runs. Every tool the page registers is recorded, and a site is listed only when at least one tool or `toolname` form is found. The same check repeats weekly.
+A browser opens the page with a small shim for `document.modelContext` installed before any script runs. Every tool the page registers is recorded, and a site is listed only when at least one tool or `toolname` form is found. The same check repeats weekly, and its results are the published dataset.
 
 ### Why a site is not detected
 

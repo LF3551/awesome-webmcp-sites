@@ -1,37 +1,46 @@
 name: Entry check
 
-# pull_request_target runs this file from the default branch. The pull request code is never checked out
-# or executed: its README is read as text through the API, and the submitted site is opened in a browser
-# in a job that only has read access.
+# Checks a pull request that adds a site, after the "Awesome lint" run for its commit.
+#
+# workflow_run runs this file from the default branch with the base repository's token, like
+# pull_request_target did (GitHub blocks pull_request_target in public repositories by default since
+# December 2026). The pull request's code is never checked out or executed: its README is read as
+# text through the API, and the submitted site is opened in a browser in a job with read access only.
 on:
-  pull_request_target:
-    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_run:
+    workflows: ["Awesome lint"]
+    types: [completed]
 
 permissions: {}
 
 concurrency:
-  group: entry-${{ github.event.pull_request.number }}
+  group: entry-${{ github.event.workflow_run.head_sha }}
   cancel-in-progress: true
 
 jobs:
-  reset:
-    if: github.event.pull_request.draft == false
+  resolve:
+    if: github.event.workflow_run.event == 'pull_request'
     runs-on: ubuntu-latest
     permissions:
-      contents: read
-      pull-requests: write
+      pull-requests: read
+    outputs:
+      number: ${{ steps.pr.outputs.number }}
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       REPO: ${{ github.repository }}
-      PR_NUMBER: ${{ github.event.pull_request.number }}
+      SHA: ${{ github.event.workflow_run.head_sha }}
     steps:
-      - name: Drop any earlier approval, a new commit must be checked again
+      - id: pr
+        name: Find the open, ready pull request whose head is the linted commit
         run: |
-          gh pr edit "$PR_NUMBER" --repo "$REPO" --remove-label automerge-ready || true
-          gh pr merge "$PR_NUMBER" --repo "$REPO" --disable-auto || true
+          number=$(gh pr list --repo "$REPO" --state open --search "$SHA" --json number,headRefOid,isDraft \
+            --jq ".[] | select(.headRefOid == \"$SHA\" and (.isDraft | not)) | .number" | head -n 1)
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+          echo "Pull request: ${number:-none}"
 
   parse:
-    needs: reset
+    needs: resolve
+    if: needs.resolve.outputs.number != ''
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -42,14 +51,14 @@ jobs:
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       REPO: ${{ github.repository }}
-      PR_NUMBER: ${{ github.event.pull_request.number }}
+      PR_NUMBER: ${{ needs.resolve.outputs.number }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 22
+          node-version: 24
       - id: parse
         run: node .github/scripts/validate-pr.mjs parse
 
@@ -64,12 +73,12 @@ jobs:
     env:
       SITE_URL: ${{ needs.parse.outputs.url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 22
+          node-version: 24
       - run: npm ci
       - run: npx playwright-core install --with-deps chromium
       - id: detect
@@ -78,7 +87,7 @@ jobs:
           echo "result=$(jq -c . detect.json)" >> "$GITHUB_OUTPUT"
 
   finalize:
-    needs: [parse, detect]
+    needs: [resolve, parse, detect]
     if: always() && needs.parse.result == 'success'
     runs-on: ubuntu-latest
     permissions:
@@ -88,22 +97,25 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       REPO: ${{ github.repository }}
-      PR_NUMBER: ${{ github.event.pull_request.number }}
-      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+      PR_NUMBER: ${{ needs.resolve.outputs.number }}
+      HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+      LINT_RESULT: ${{ github.event.workflow_run.conclusion }}
       TEXT_RESULT: ${{ needs.parse.outputs.text }}
       DETECT_RESULT: ${{ needs.detect.outputs.result }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 22
+          node-version: 24
       - id: check
         run: node .github/scripts/validate-pr.mjs finalize
       - name: Comment the result
         run: gh pr comment "$PR_NUMBER" --repo "$REPO" --body-file report.md --edit-last --create-if-none
-      - name: Label and enable auto-merge for the checked commit only
+      - name: Label, and merge the checked commit only
+        env:
+          OK: ${{ steps.check.outputs.ok }}
         run: |
           current=$(gh pr view "$PR_NUMBER" --repo "$REPO" --json headRefOid --jq .headRefOid)
           if [ "$current" != "$HEAD_SHA" ]; then
@@ -112,9 +124,11 @@ jobs:
           fi
           gh label create automerge-ready --repo "$REPO" --color 0E8A16 --force
           gh label create needs-review --repo "$REPO" --color D93F0B --force
-          if [ "${{ steps.check.outputs.ok }}" = "true" ]; then
+          if [ "$OK" = "true" ] && [ "$LINT_RESULT" = "success" ]; then
             gh pr edit "$PR_NUMBER" --repo "$REPO" --add-label automerge-ready --remove-label needs-review
-            gh pr merge "$PR_NUMBER" --repo "$REPO" --auto --squash
+            # Merges once the required checks pass, and only if the head is still this commit.
+            gh pr merge "$PR_NUMBER" --repo "$REPO" --auto --squash --match-head-commit "$HEAD_SHA"
           else
             gh pr edit "$PR_NUMBER" --repo "$REPO" --add-label needs-review --remove-label automerge-ready
+            gh pr merge "$PR_NUMBER" --repo "$REPO" --disable-auto || true
           fi

@@ -1,3 +1,5 @@
 node_modules/
 report.md
 results.json
+_site/
+sites.json
