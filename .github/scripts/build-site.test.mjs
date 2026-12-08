@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { commonTools, esc, renderPage } from './build-site.mjs';
+import { commonTools, datasetJsonLd, esc, renderPage, sitemapXml } from './build-site.mjs';
 
 const site = (name, tools, extra = {}) => ({
   name, url: `https://${name.toLowerCase()}.example/`, section: 'Tools and utilities', description: `${name} site.`, verified: true,
@@ -29,4 +29,15 @@ test('renderPage: every verified site and its tools, escaped; failing sites left
   assert.doesNotMatch(html, /Down<\/a>/);
   assert.match(html, /<dd>1<\/dd>/, 'one verified site');
   assert.match(html, /toolname="search_sites"/, 'the page offers its own WebMCP form');
+});
+
+test('dataset structured data: valid JSON, the author, and no way to end the script element', () => {
+  const data = { checkedAt: '2026-12-07T06:00:00Z', sections: [], sites: [] };
+  const json = datasetJsonLd(data, 2, 5);
+  const parsed = JSON.parse(json);
+  assert.equal(parsed['@type'], 'Dataset');
+  assert.equal(parsed.creator.name, 'Aleksei Aleinikov');
+  assert.match(parsed.distribution[0].contentUrl, /sites\.json$/);
+  assert.doesNotMatch(datasetJsonLd({ ...data, checkedAt: '</script><b>' }, 1, 1), /<\/script>/);
+  assert.match(sitemapXml(data), /<lastmod>2026-12-07<\/lastmod>/);
 });

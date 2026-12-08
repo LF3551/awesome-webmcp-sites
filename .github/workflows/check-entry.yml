@@ -91,6 +91,7 @@ jobs:
     if: always() && needs.parse.result == 'success'
     runs-on: ubuntu-latest
     permissions:
+      actions: write
       contents: write
       pull-requests: write
     env:
@@ -113,7 +114,8 @@ jobs:
         run: node .github/scripts/validate-pr.mjs finalize
       - name: Comment the result
         run: gh pr comment "$PR_NUMBER" --repo "$REPO" --body-file report.md --edit-last --create-if-none
-      - name: Label, and merge the checked commit only
+      - id: merge
+        name: Label, and merge the checked commit only
         env:
           OK: ${{ steps.check.outputs.ok }}
         run: |
@@ -128,7 +130,29 @@ jobs:
             gh pr edit "$PR_NUMBER" --repo "$REPO" --add-label automerge-ready --remove-label needs-review
             # Merges once the required checks pass, and only if the head is still this commit.
             gh pr merge "$PR_NUMBER" --repo "$REPO" --auto --squash --match-head-commit "$HEAD_SHA"
+            echo "merged=pending" >> "$GITHUB_OUTPUT"
           else
             gh pr edit "$PR_NUMBER" --repo "$REPO" --add-label needs-review --remove-label automerge-ready
             gh pr merge "$PR_NUMBER" --repo "$REPO" --disable-auto || true
           fi
+      # A merge made with the workflow token starts no other workflow, so the list on GitHub Pages
+      # would wait for the weekly run. Wait for the merge (it follows the required checks), then
+      # start the publication explicitly.
+      - name: Publish the updated list once merged
+        if: steps.merge.outputs.merged == 'pending'
+        run: |
+          for attempt in $(seq 1 40); do
+            state=$(gh pr view "$PR_NUMBER" --repo "$REPO" --json state --jq .state)
+            if [ "$state" = "MERGED" ]; then
+              gh workflow run publish.yml --repo "$REPO" --ref main
+              echo "Merged; publication started"
+              exit 0
+            fi
+            if [ "$state" = "CLOSED" ]; then
+              echo "Closed without a merge"
+              exit 0
+            fi
+            sleep 30
+          done
+          echo "Not merged within 20 minutes; the weekly run will publish it"
+

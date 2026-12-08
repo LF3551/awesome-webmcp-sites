@@ -2,7 +2,8 @@ name: Verify and publish
 
 # Opens every listed site in a browser, writes the dataset of their WebMCP tools (sites.json), and
 # publishes it with the searchable list on GitHub Pages. Runs weekly, after every change to the
-# list, and on demand. The weekly run also reports sites that stopped registering tools.
+# list (also started by the entry check after an automatic merge), and on demand. Only the weekly
+# run reports sites that stopped registering tools.
 on:
   schedule:
     - cron: "0 6 * * 1"
@@ -39,7 +40,7 @@ jobs:
         with:
           path: _site
       - name: Open an issue for sites that stopped registering tools
-        if: github.event_name != 'push' && steps.verify.outputs.failed != '0'
+        if: github.event_name == 'schedule' && steps.verify.outputs.failed != '0'
         uses: peter-evans/create-issue-from-file@fca9117c27cdc29c6c4db3b86c48e4115a786710 # v6.0.0
         with:
           title: Listed sites that stopped registering WebMCP tools

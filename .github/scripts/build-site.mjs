@@ -9,6 +9,33 @@ import path from 'node:path';
 const ROOT = path.resolve(import.meta.dirname, '..', '..');
 const OUT = path.join(ROOT, '_site');
 const REPO = 'https://github.com/LF3551/awesome-webmcp-sites';
+const PAGES = 'https://lf3551.github.io/awesome-webmcp-sites/';
+const AUTHOR = { '@type': 'Person', name: 'Aleksei Aleinikov', url: 'https://www.alekseialeinikov.com', sameAs: ['https://github.com/LF3551'] };
+
+// schema.org Dataset, so the data can appear in Google Dataset Search. '<' is escaped so the JSON
+// cannot end the script element.
+export function datasetJsonLd(data, siteCount, toolCount) {
+  const json = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: 'Awesome WebMCP Sites: live websites and their WebMCP tools',
+    description: `${siteCount} live websites that expose ${toolCount} tools to AI agents with WebMCP, each opened in a real browser and re-checked every week: the site, its section, and every tool it registers on load (name, description, JavaScript or HTML form).`,
+    url: PAGES,
+    sameAs: REPO,
+    license: 'https://opensource.org/licenses/MIT',
+    isAccessibleForFree: true,
+    keywords: ['WebMCP', 'AI agents', 'Model Context Protocol', 'browser agents', 'agentic web'],
+    creator: AUTHOR,
+    maintainer: AUTHOR,
+    dateModified: data.checkedAt,
+    distribution: [{ '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${PAGES}sites.json` }],
+  });
+  return json.replace(/</g, '\\u003c');
+}
+
+export function sitemapXml(data) {
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${PAGES}</loc><lastmod>${data.checkedAt.slice(0, 10)}</lastmod></url>\n</urlset>\n`;
+}
 
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 export const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -56,7 +83,9 @@ export function renderPage(data) {
 <link rel="canonical" href="https://lf3551.github.io/awesome-webmcp-sites/">
 <meta property="og:title" content="Awesome WebMCP Sites">
 <meta property="og:description" content="${sites.length} live websites with ${toolCount} WebMCP tools for AI agents, verified every week.">
+<meta name="author" content="Aleksei Aleinikov">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">${datasetJsonLd(data, sites.length, toolCount)}</script>
 </head>
 <body>
 <header class="top">
@@ -122,6 +151,7 @@ if (process.argv[1] && process.argv[1].endsWith('build-site.mjs')) {
   writeFileSync(path.join(OUT, 'index.html'), renderPage(data));
   writeFileSync(path.join(OUT, 'sites.json'), `${JSON.stringify(data, null, 2)}\n`);
   for (const file of ['app.js', 'style.css']) copyFileSync(path.join(ROOT, 'site', file), path.join(OUT, file));
+  writeFileSync(path.join(OUT, 'sitemap.xml'), sitemapXml(data));
   writeFileSync(path.join(OUT, '.nojekyll'), '');
   console.log(`_site/ built: ${data.verified} of ${data.count} sites, ${data.toolCount} tools`);
 }
