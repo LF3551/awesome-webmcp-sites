@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { analyze, detectionChecks } from './validate-pr.mjs';
+import { analyze, detectionChecks, safeToolName } from './validate-pr.mjs';
 
 const base = [
   '## Contents',
@@ -66,4 +66,14 @@ test('detection rows', () => {
   assert.ok(detectionChecks({ status: 200, tools: [{ name: 'search' }], forms: [] }).every((c) => c.ok));
   assert.ok(!detectionChecks({ status: 200, tools: [], forms: [] }).every((c) => c.ok));
   assert.ok(!detectionChecks(null).every((c) => c.ok));
+});
+
+test('tool names from a site cannot inject markdown into the bot comment', () => {
+  assert.equal(safeToolName('search_products'), 'search_products');
+  assert.equal(safeToolName('x](https://evil.example) @someone | `y`'), 'xhttps:evil.examplesomeoney');
+  assert.equal(safeToolName(''), '(unnamed)');
+  assert.equal(safeToolName('a'.repeat(80)).length, 48);
+  const [, tools] = detectionChecks({ status: 200, tools: [{ name: '[click](https://x.example)' }, { name: 'ok_tool' }], forms: [] });
+  assert.match(tools.label, /`clickhttps:x.example`, `ok_tool`/);
+  assert.doesNotMatch(tools.label, /\]\(/);
 });

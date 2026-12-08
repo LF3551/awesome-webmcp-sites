@@ -57,13 +57,17 @@ export function analyze(base, head, patch) {
   return { checks, entry };
 }
 
+// Tool names come from the submitted site and end up in a public comment: only plain identifier
+// characters are kept, so a name cannot add links, @mentions or break the table.
+export const safeToolName = (name) => String(name ?? '').replace(/[^A-Za-z0-9_.:-]/g, '').slice(0, 48) || '(unnamed)';
+
 // Turns browser detection output into check rows.
 export function detectionChecks(d) {
   if (!d) return [{ ok: false, label: 'Browser check did not run' }];
   const names = [...d.tools.map((t) => t.name), ...d.forms.map((f) => f.name)];
   return [
     { ok: d.status > 0 && d.status < 400, label: `Page loads (HTTP ${d.status || 'no response'})` },
-    { ok: names.length > 0, label: names.length ? `Registers ${names.length} WebMCP tool(s) on load: ${names.slice(0, 6).join(', ')}` : 'Registers at least one WebMCP tool on load' },
+    { ok: names.length > 0, label: names.length ? `Registers ${names.length} WebMCP tool(s) on load: ${names.slice(0, 6).map((n) => `\`${safeToolName(n)}\``).join(', ')}` : 'Registers at least one WebMCP tool on load' },
   ];
 }
 
