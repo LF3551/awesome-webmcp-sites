@@ -67,7 +67,20 @@ function siteRow(site) {
 </li>`;
 }
 
-export function renderPage(data) {
+// The star count is read once at build time; without it the button just has no number.
+export async function fetchStars(repoUrl, token = process.env.GITHUB_TOKEN) {
+  try {
+    const api = repoUrl.replace('https://github.com/', 'https://api.github.com/repos/');
+    const res = await fetch(api, { headers: { accept: 'application/vnd.github+json', ...(token ? { authorization: `Bearer ${token}` } : {}) } });
+    if (!res.ok) return null;
+    const count = (await res.json()).stargazers_count;
+    return Number.isInteger(count) ? count : null;
+  } catch {
+    return null;
+  }
+}
+
+export function renderPage(data, { stars = null } = {}) {
   const sites = data.sites.filter((s) => s.verified);
   const common = commonTools(sites);
   const formSites = sites.filter((s) => s.tools.some((t) => t.kind === 'form')).length;
@@ -99,7 +112,7 @@ export function renderPage(data) {
       <div><dt>Checked</dt><dd><time datetime="${esc(data.checkedAt)}">${dateOf(data.checkedAt)}</time></dd></div>
     </dl>
     <p class="actions">
-      <a class="button" href="${REPO}">Star the list on GitHub</a>
+      <a class="button" href="${REPO}">Star the list on GitHub${Number.isInteger(stars) ? ` · ★ ${stars.toLocaleString('en-US')}` : ''}</a>
       <a class="button is-quiet" href="sites.json" download>Download sites.json</a>
       <a class="button is-quiet" href="${REPO}/blob/main/CONTRIBUTING.md">Add your site</a>
     </p>
@@ -135,6 +148,14 @@ export function renderPage(data) {
   </section>`).join('')}
 </main>
 
+<section class="wrap cta" aria-labelledby="cta-title">
+  <h2 id="cta-title">Found something useful?</h2>
+  <p>A star on GitHub helps other people find this list. New entries and fixes are welcome too.</p>
+  <p class="actions">
+    <a class="button" href="${REPO}">Star on GitHub</a>
+    <a class="button is-quiet" href="${REPO}/blob/main/CONTRIBUTING.md">Add an entry</a>
+  </p>
+</section>
 <footer class="wrap foot">
   <p>Maintained by <a href="https://www.alekseialeinikov.com">Aleksei Aleinikov</a>. Built from <a href="${REPO}">the list on GitHub</a> and <a href="sites.json">its dataset</a> (MIT license). This page registers WebMCP tools too: <code>search_sites</code>, <code>get_site</code> and <code>list_sections</code>.</p>
 </footer>
@@ -148,7 +169,7 @@ if (process.argv[1] && process.argv[1].endsWith('build-site.mjs')) {
   const input = process.argv[2] || 'sites.json';
   const data = JSON.parse(readFileSync(input, 'utf8'));
   mkdirSync(OUT, { recursive: true });
-  writeFileSync(path.join(OUT, 'index.html'), renderPage(data));
+  writeFileSync(path.join(OUT, 'index.html'), renderPage(data, { stars: await fetchStars(REPO) }));
   writeFileSync(path.join(OUT, 'sites.json'), `${JSON.stringify(data, null, 2)}\n`);
   for (const file of ['app.js', 'style.css']) copyFileSync(path.join(ROOT, 'site', file), path.join(OUT, file));
   writeFileSync(path.join(OUT, 'sitemap.xml'), sitemapXml(data));
