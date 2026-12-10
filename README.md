@@ -94,6 +94,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 
 ## Finance, jobs and business
 
+- [AllRatesToday](https://allratestoday.com/) - Exchange rate API for developers; agents can look up a currency rate, list the covered central banks and read the latest official rate table of one of them.
 - [Carejobs](https://carejobs.now/) - Search open nursing, allied health and care jobs; agents can search jobs and check pay.
 - [Coinranking](https://coinranking.com/chart/coin/Qwsogvtv82FCd+bitcoin-btc/price) - Cryptocurrency price tracker; agents can drive the Pro Chart through tools.
 - [ConversorSEPA](https://www.conversorsepa.es/utilidades) - Free SEPA utilities in Spanish; agents can validate IBANs and SEPA direct debit XML, generate IBANs, SEPA creditor identifiers and GiroCodes, and search the SEPA help center.
