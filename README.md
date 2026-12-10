@@ -151,6 +151,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Timeline Studio](https://video-editor.ai-creator.top/) - Timeline-based video editor with AI voiceovers and captions; agents can inspect and edit tracks.
 - [Toban](https://toban.app/) - Free duty-roster app in Japanese; agents can list schedules and current assignments.
 - [TypeMatchup](https://www.typematchup.org/) - Calculate Pokémon type effectiveness, check a single or dual type’s weaknesses and resistances, and list all 18 types.
+- [Vidmoat](https://vidmoat.com/) - AI video editor; agents can search templates, help articles and tool pages, read current pricing, find the MCP and API connection details, and open pages of the site.
 - [WebConverter](https://webconverter.app/webmcp.html) - File converter run as a WebMCP server: agents can convert images and combine them into PDFs.
 - [WordMeasure](https://wordmeasure.com/) - Free word and character counter; agents can count text, check it against social and search limits, change its case and measure keyword density.
 
