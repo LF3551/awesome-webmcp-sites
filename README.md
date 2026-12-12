@@ -218,6 +218,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Turnfeed](https://turnfeed.theodornengoy.chatgpt.site/) - Social feed with ChatGPT sign-in, hosted on ChatGPT Sites.
 - [Verdant Market](https://verdant-market-grocery.openai.chatgpt.site/#home) - Neighborhood grocery demo where agents list departments and search products.
 - [WanderNote](https://wandernote.openai.chatgpt.site/) - Travel planner where agents read and set trip details.
+- [WebMCP Agent Skill demo](https://hadarge.github.io/webmcp-agent-skill/) - Agents can add notes, echo text, read the page time and send a test message through a toolname form.
 - [WebMCP Blackjack](https://webmcp-blackjack.heejae.dev/) - Blackjack game where agents read the state and wait for phases.
 - [WebMCP Challenge](https://webmcp-challenge.examples.workers.dev/) - Build and test WebMCP apps on Cloudflare for the OpenAI WebMCP Hackathon.
 - [WebMCP Excalidraw Demo](https://shidh.in/demo/webmcp-excalidraw/) - Agents generate and validate Mermaid diagrams for Excalidraw.
