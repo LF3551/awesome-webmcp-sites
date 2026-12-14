@@ -149,6 +149,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [SimplePDF](https://ai.simplepdf.com/editor) - Fill out and sign PDFs in the browser; agents can set field values and drive the embedded editor.
 - [SpeedOf.Me](https://speedof.me/m/) - Internet speed test; agents can run a test and create a share link.
 - [Stacktr](https://stacktr.ee/) - Sends reports, audits and proposals as private pages; agents can publish HTML.
+- [Straighten](https://straighten.app) - Combine and mix pages from multiple documents into one clean PDF in the browser; agents can add files, rotate/crop/reorder pages, export the finished PDF and buy Pro passes autonomously over HTTP 402.
 - [Timeline Studio](https://video-editor.ai-creator.top/) - Timeline-based video editor with AI voiceovers and captions; agents can inspect and edit tracks.
 - [Toban](https://toban.app/) - Free duty-roster app in Japanese; agents can list schedules and current assignments.
 - [TypeMatchup](https://www.typematchup.org/) - Calculate Pokémon type effectiveness, check a single or dual type’s weaknesses and resistances, and list all 18 types.
