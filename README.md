@@ -121,6 +121,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro) - Documentation of the Model Context Protocol; agents can search docs, read pages and navigate.
 - [OpenAI Learn](https://learn.chatgpt.com/docs/webmcp) - Documentation site; agents can search OpenAI docs and look up pages and context.
 - [Orshot](https://orshot.com/) - Generates images, PDFs and videos from templates; agents can search templates and read details.
+- [ParlayAPI](https://jacobiusmakes.github.io/parlayapi-collections/archive-check/) - Check a game date against the reported first and last archive dates for one sportsbook and league, and get the row count and source link.
 - [Pixly](https://pixly.gg/) - Minecraft server hosting billed by the hour; agents can sign in and run console commands.
 - [Render](https://render.com/) - Cloud hosting platform; agents can search the docs and fetch pages as Markdown.
 - [Sentry](https://sentry.io/welcome/) - Application monitoring for developers; agents can find the right Sentry destination.
