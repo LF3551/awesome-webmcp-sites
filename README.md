@@ -199,6 +199,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 
 - [AI Agent Text Editor](https://bandarra.me/apps/webmcp-text-editor/) - Text editor where agents read the editor state and use skills to edit documents.
 - [Cadence](https://cadence-webmcp.ashrafahmed1232.workers.dev/) - Agent-native issue tracker built on WebMCP; agents can list, search and read issues.
+- [Celery Leaf Lab](https://celery-web.github.io/leaf-lab/) - Agents can solve pixel card puzzles, test a choice against a six-card set and compare example draw costs.
 - [Cesium Agent Lab](https://cesium-browser-agent.pages.dev/) - 3D globe sandbox where agents control the camera and the view through dozens of tools.
 - [Codex Modeling Studio](https://codex-modeling-studio.openai.chatgpt.site/) - Browser workspace where agents author 3D scenes through tools.
 - [Consequence](https://consequence-webmcp.ashrafahmed1232.workers.dev/) - Fictional high-stakes application where every field has a permission class, built on WebMCP.
