@@ -134,6 +134,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Admin Toolkit](https://admintoolkit.io/) - Browser-based diagnostics for admins: agents can check AI crawler access, validate llms.txt and run DNS lookups.
 - [AI Science Tracker](https://aisciencetracker.org/) - Catalog of AI-enabled scientific discoveries; agents can search discoveries and vulnerabilities and open a record with its original source.
 - [Archipelago](https://warrenperez.com/en/archipelago/) - Maps a Notion workspace for free; agents can read service details and output.
+- [AutoHorse](https://autohorse.top/en) - Developer utility workbench; agents can generate UUIDv7 and ULID identifiers, strip tracking parameters from URLs, decode JWT payloads, calculate automation payback, and fetch public 2026 GitHub receipts.
 - [Cocktail](https://cocktail.glass/) - Browse 500 cocktail recipes by ingredient, glass or category; agents can search and fetch recipes.
 - [Craft Quantities](https://craftquantities.com/developers/webmcp/) - Free construction quantity calculators with about 200 tools; agents can run calculators and look up formulas.
 - [Health Vietnam](https://healthvietnam.com/en/tools/bmi) - Evidence-based multilingual health library and 16 clinical calculators; agents can run the WHO Asia-Pacific BMI/BMR/TDEE calculator, search medical articles across 8 languages, and subscribe to updates.
