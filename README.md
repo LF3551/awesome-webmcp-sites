@@ -163,6 +163,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 
 - [Agent Ready](https://agent-ready.dev/) - Scores a website against the Vercel Agent Readability Spec and the llmstxt.org standard; agents can scan a site and fetch the report.
 - [Discovered Labs](https://discoveredlabs.com/blog/prepare-your-website-for-webmcp-a-step-by-step-implementation-checklist) - Checklist for preparing a website for WebMCP; agents can calculate evaluation sample sizes and book an intro call.
+- [Diting](https://diting.aginx.net/wpt.html) - Query Diting v0.15.0 upstream WPT Tier-A 47-suite results by suite or tier, filter passing suites, and fetch platform install commands.
 - [FAF WebMCP Playground](https://faf.one/webmcp) - Score a project.faf file, generate AGENTS.md and fill the context card in the browser.
 - [Growth Radar](https://growthradar.app/audit) - Free check of how Google and AI assistants read a website; agents can start a check.
 - [Is AI Native](https://isainative.dev/) - Scans public GitHub repositories for prompts, instructions, agents, skills, hooks and MCP use.
