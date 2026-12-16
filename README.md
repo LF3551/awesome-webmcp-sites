@@ -249,7 +249,7 @@ The check sees tools that register when the page loads. Tools created after a cl
 
 ### Which browsers support WebMCP
 
-Support is rolling out in Chromium-based browsers as an experiment, and the standard is still a proposal. The specification repository linked at the top has the current status. [Diting](https://github.com/yinnho/diting) is an open-source headless web engine for AI agents with native WebMCP enabled by default (see the [WPT scorecard](https://diting.aginx.net/wpt.html)).
+Support is rolling out in Chromium-based browsers as an experiment, and the standard is still a proposal. The specification repository linked at the top has the current status. Outside browsers, [Diting](https://github.com/yinnho/diting) is an open-source headless engine for AI agents that implements WebMCP and publishes its [WPT results](https://diting.aginx.net/wpt.html).
 
 ### How to add a site
 
