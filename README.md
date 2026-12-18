@@ -124,6 +124,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Orshot](https://orshot.com/) - Generates images, PDFs and videos from templates; agents can search templates and read details.
 - [ParlayAPI](https://jacobiusmakes.github.io/parlayapi-collections/archive-check/) - Check a game date against the reported first and last archive dates for one sportsbook and league, and get the row count and source link.
 - [Pixly](https://pixly.gg/) - Minecraft server hosting billed by the hour; agents can sign in and run console commands.
+- [Radar Agent Tools](https://radarbg.com/static/reports/radar-webmcp/index.html) - Deterministic data APIs for agents: search 1,100+ business, compliance, finance and web-data tools, inspect the hosted MCP catalog and read current pricing.
 - [Render](https://render.com/) - Cloud hosting platform; agents can search the docs and fetch pages as Markdown.
 - [Sentry](https://sentry.io/welcome/) - Application monitoring for developers; agents can find the right Sentry destination.
 - [Telerik UI for Blazor Demos](https://demos.telerik.com/blazor-ui/marketing-campaigns/webmcp-operations-hub) - Blazor component demos where agents drive the examples, such as a warehouse map.
