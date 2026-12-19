@@ -76,6 +76,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Alo Yoga](https://www.aloyoga.com/) - Yoga clothing and accessories store; agents can search the catalog and browse products.
 - [Away](https://www.awaytravel.com/) - Travel essentials store; agents can search the catalog and read product details.
 - [Bestprice](https://www.bestprice.gr/) - Greek price comparison site; agents can search products and open the results.
+- [Bitrefill](https://www.bitrefill.com/) - Browse, buy, and manage gift cards, mobile top-ups, and eSIMs across 180+ countries; agents can search products, check prices, pay with crypto, card, Apple Pay or Google Pay and track the order.
 - [Brooklinen](https://www.brooklinen.com/) - Bedding store; agents can search the catalog and browse products.
 - [Dupe.com](https://dupe.com/) - Finds affordable alternatives to designer products; agents can search for dupes.
 - [Glossier](https://www.glossier.com/) - Beauty store; agents can search the catalog and browse products.
