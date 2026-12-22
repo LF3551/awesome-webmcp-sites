@@ -36,7 +36,6 @@ Once listed, you can show it:
 
 ```markdown
 [![Listed on Awesome WebMCP Sites](https://img.shields.io/badge/Listed_on-Awesome_WebMCP_Sites-0b6e4f)](https://github.com/LF3551/awesome-webmcp-sites)
-- [Moon Catcher Wire](https://www.mooncatcherwire.com/) - Crypto news site; agents can read the current board of stories ranked by AI market-impact score, search stories, list topics and read Bitcoin signals.
 ```
 
 ## Check your site
