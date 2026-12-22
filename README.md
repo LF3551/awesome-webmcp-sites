@@ -104,6 +104,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [GenerateSEPA](https://www.generatesepa.com/utilities) - Free SEPA tools; agents can validate IBANs and SEPA direct debit XML, generate IBANs, SEPA creditor identifiers and GiroCodes, and search the SEPA help center.
 - [Himalayas](https://himalayas.app/) - Remote job board; agents can search for remote jobs, view job details and look up companies.
 - [Independent Insurance Agencies](https://independentinsuranceagencies.com/) - Directory of independent insurance agency offices in the US; agents can search offices by place and find and read state and town pages.
+- [Moon Catcher Wire](https://www.mooncatcherwire.com/) - Crypto news site; agents can read the current board of stories ranked by AI market-impact score, search stories, list topics and read Bitcoin signals.
 - [Settled Estate](https://settledestate.com/webmcp/) - Browser tools to search estate guidance and compare options for online wills.
 - [YubHub](https://yubhub.co/) - Live jobs from top employers pulled from careers pages; agents can search and browse jobs.
 
