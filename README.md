@@ -128,6 +128,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Pixly](https://pixly.gg/) - Minecraft server hosting billed by the hour; agents can sign in and run console commands.
 - [Render](https://render.com/) - Cloud hosting platform; agents can search the docs and fetch pages as Markdown.
 - [Sentry](https://sentry.io/welcome/) - Application monitoring for developers; agents can find the right Sentry destination.
+- [Sites in the Woods](https://sitesinthewoods.com/) - Website monitor for people and AI agents; agents can list public status pages with their uptime and read the prices.
 - [Telerik UI for Blazor Demos](https://demos.telerik.com/blazor-ui/marketing-campaigns/webmcp-operations-hub) - Blazor component demos where agents drive the examples, such as a warehouse map.
 - [Zuplo](https://zuplo.com/) - API gateway for APIs, LLMs and MCP; agents can search docs and book a demo.
 
