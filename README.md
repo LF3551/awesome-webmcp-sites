@@ -184,6 +184,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Site Passport](https://sitepassport.org/) - Free check of whether a website is ready for AI agents.
 - [Turva](https://turva.dev/) - Agent-readiness audits for websites and APIs, plus Shopify checks.
 - [UCP Playground](https://ucp.new/) - Explore the Universal Commerce Protocol with live Shopify catalog search.
+- [Verpeak](https://verpeak.com/) - AI search visibility and 42-bot crawler readiness audit; agents can prefill the homepage audit form with a public domain via prefill_ai_readiness_audit.
 - [WebMCP Checker](https://webmcp-checker.com/) - Audit whether a site is ready for AI agents and inspect its WebMCP info.
 - [WebMCP Directory](https://webmcp.com/) - Explore agent-ready websites and Shopify stores; agents can search the directory and get a site's tools.
 - [WebMCP Registry](https://webmcp-registry.dev/) - Public index for WebMCP tool contracts; agents can search tools and domains.
