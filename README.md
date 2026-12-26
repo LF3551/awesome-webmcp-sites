@@ -119,6 +119,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Customer.io](https://customer.io/) - Customer engagement platform; agents can open product pages and start a free trial.
 - [doc.cheap](https://doc.cheap/mcp) - Passport, ID card and driver licence OCR API; agents can run a sandbox passport recognition, open the MRZ checker, read API docs, check pricing and fetch the MCP server card.
 - [Fly.io](https://fly.io/) - App hosting on hardware-isolated VMs; agents can list resources, open the quickstart and navigate.
+- [GitBook Docs](https://gitbook.com/docs) - Search the documentation, read full pages in Markdown and report documentation issues.
 - [Glama](https://glama.ai/) - Directory of MCP servers, scanned and scored; agents can search servers.
 - [Intlayer](https://intlayer.org/) - Internationalization and content management library; agents can search and list its documentation.
 - [MCP-B Docs](https://docs.mcp-b.ai/) - WebMCP documentation with tutorials, polyfills and React packages; agents can read docs info.
