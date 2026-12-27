@@ -80,6 +80,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Brooklinen](https://www.brooklinen.com/) - Bedding store; agents can search the catalog and browse products.
 - [Dupe.com](https://dupe.com/) - Finds affordable alternatives to designer products; agents can search for dupes.
 - [Glossier](https://www.glossier.com/) - Beauty store; agents can search the catalog and browse products.
+- [HeroesPrint](https://www.heroesprint.eu/en/order-with-your-ai-agent.html) - Online print store where agents can compare materials and sizes, quote printing and shipping, and prepare a cart for customer review.
 - [Ippodo Tea](https://ippodotea.com/) - Family-run Kyoto tea company; agents can recommend teas and read brewing guides.
 - [Kith](https://www.kith.com/) - Fashion and lifestyle store; agents can search the catalog, browse the store and read product details.
 - [Reebok](https://www.reebok.com/) - Athletic shoes and apparel; agents can search the catalog and browse the store.
