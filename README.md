@@ -145,6 +145,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [CalculatorLib](https://calculatorlib.com/) - Online calculators and unit converters; agents can search calculators, open one, read its inputs and run it on the page.
 - [Cocktail](https://cocktail.glass/) - Browse 500 cocktail recipes by ingredient, glass or category; agents can search and fetch recipes.
 - [Craft Quantities](https://craftquantities.com/developers/webmcp/) - Free construction quantity calculators with about 200 tools; agents can run calculators and look up formulas.
+- [domains.fun](https://domains.fun/) - Search public domain listings, estimate one domain’s resale range in USD and compare possible buyer groups for up to ten names.
 - [Health Vietnam](https://healthvietnam.com/en/tools/bmi) - Multilingual health library with 60 clinical calculators and 52 quizzes; agents can list and run the calculators, search quizzes and articles, and read the evidence behind an article in 8 languages.
 - [Image to SVG Converter](https://botmonster.com/image2svg/) - Converts PNG, JPEG and WebP images to SVG in the browser; agents can query site capabilities and blog posts.
 - [JSON-stat WebMCP Explorer](https://jsonstat.com/webmcp/?url=https%3A%2F%2Fjson-stat.org%2Fsamples%2Fcollection.json) - Explore JSON-stat endpoints; agents can fetch datasets, inspect metadata and change the view.
