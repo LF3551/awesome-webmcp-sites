@@ -92,6 +92,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Airport Lounge List](https://airportloungelist.com/) - Search 2,600+ airport lounges at 870+ airports; agents can look up lounges by airport and read lounge details.
 - [eSIM Data Plans](https://flo-voice1.com/esim) - Data eSIMs for travelers; agents can list plans and buy a plan.
 - [Fever](https://feverup.com/) - Discover and book events and experiences; agents can search plans, toggle favorites and list cities.
+- [iQuota](https://iquota.io/es) - Independent hotels and holiday rentals in Spain; agents can search live availability and prices and read property details.
 - [NaCzarter](https://naczarter.pl/en/developers/webmcp) - Charter booking site; agents can search charters, get quotes and read charter details.
 
 ## Finance, jobs and business
