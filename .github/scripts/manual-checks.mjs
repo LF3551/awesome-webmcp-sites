@@ -5,6 +5,10 @@ export const MANUAL_CHECKS = {
     reason: 'Starts its 3D renderer, and then registers its tools, only with a hardware WebGPU adapter.',
     confirmed: '2026-12-07',
   },
+  'https://healthvietnam.com/en/tools/bmi': {
+    reason: 'Blocks automated clients with HTTP 403/429; the page registered 10 tools on load when last checked from a normal network.',
+    confirmed: '2026-12-22',
+  },
   'https://webmcp-checker.com/': {
     reason: 'Answers headless Chromium with HTTP 403; in a normal browser the page registers its tools on load.',
     confirmed: '2026-12-16',

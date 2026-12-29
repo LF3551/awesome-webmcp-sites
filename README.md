@@ -119,7 +119,6 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Chainstack](https://chainstack.com/) - Blockchain infrastructure provider; agents can fetch site info and search its content.
 - [Cloudflare Developer Docs: WebMCP](https://developers.cloudflare.com/browser-run/features/webmcp/) - Cloudflare docs page about WebMCP in Browser Run; agents can search the docs.
 - [Customer.io](https://customer.io/) - Customer engagement platform; agents can open product pages and start a free trial.
-- [doc.cheap](https://doc.cheap/mcp) - Passport, ID card and driver licence OCR API; agents can run a sandbox passport recognition, open the MRZ checker, read API docs, check pricing and fetch the MCP server card.
 - [Fly.io](https://fly.io/) - App hosting on hardware-isolated VMs; agents can list resources, open the quickstart and navigate.
 - [GitBook Docs](https://gitbook.com/docs) - Search the documentation, read full pages in Markdown and report documentation issues.
 - [Glama](https://glama.ai/) - Directory of MCP servers, scanned and scored; agents can search servers.
