@@ -167,6 +167,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Tianji Ziwei](https://tianji-ziwei-a26.pages.dev/) - Deterministic Chinese lunisolar, Zi Wei Dou Shu chart, and 64-hexagram Yangzhai Feng Shui calculator; agents can compute charts, look up bedroom hexagrams, and check 2027 Tai Sui.
 - [Timeline Studio](https://video-editor.ai-creator.top/) - Timeline-based video editor with AI voiceovers and captions; agents can inspect and edit tracks.
 - [Toban](https://toban.app/) - Free duty-roster app in Japanese; agents can list schedules and current assignments.
+- [Tsukaeru Check](https://tsukaeru-check.vercel.app/ai) - Free calculators; agents can test whether a campaign added purchases, size a holdout group, compare AI mention counts and write questions about a Japanese condo listing.
 - [TypeMatchup](https://www.typematchup.org/) - Calculate Pokémon type effectiveness, check a single or dual type’s weaknesses and resistances, and list all 18 types.
 - [Vidmoat](https://vidmoat.com/) - AI video editor; agents can search templates, help articles and tool pages, read current pricing, find the MCP and API connection details, and open pages of the site.
 - [WebConverter](https://webconverter.app/webmcp.html) - File converter run as a WebMCP server: agents can convert images and combine them into PDFs.
