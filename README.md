@@ -224,6 +224,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Kanban Board](https://webmcp-kanban-demo.vercel.app/) - Kanban demo where agents read the board and create cards.
 - [Lumen Labs](https://www.persona-chat.dev/webmcp-slides.html) - Presentation demo where agents read the deck overview and slides.
 - [Margin](https://margin-local-docs.openai.chatgpt.site/) - Private, local-first documentation editor where people and agents collaborate.
+- [mario-ace-webmcp](https://mario-ace-webmcp.fly.dev/) - Run your own programs inside Super Mario Bros.: agents write code, press buttons, and read the screen and memory.
 - [Open for Agents Demo](https://demo.openforagents.com/) - Declarative browser-agent actions demo; agents can read site info, post types and navigation.
 - [Paperie](https://paperie-webmcp-greeting-cards.openai.chatgpt.site/) - Greeting-card studio where agents set the recipient and the message.
 - [Parity](https://parity-webmcp.vercel.app/) - Booking demo for specialist care where the UI, a command palette and an agent share one state.
