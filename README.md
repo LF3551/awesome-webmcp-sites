@@ -158,6 +158,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Kakeklar](https://kakeklar.no/?gjester=12&alder=6) - Free children's birthday calculator; agents can plan a party and get a shopping list.
 - [Korean Romanize](https://korean-romanize.pages.dev/home) - Converts Korean Hangul addresses, place names and personal names to the Revised Romanization of Korean.
 - [NotADevBlog](https://notadevblog.com/) - Browser tools for dates, time zones, cron, hashes, IBAN, JSON Schema and certificates; agents can find a function for a task and run it.
+- [Open Agent Guide](https://www.openagentguide.com/) - Find AI tools by task and compare pricing, trust (data retention), integrations (MCP, SDKs) and portability (self-hosting, data export).
 - [QR Code Crafter](https://qrcodecrafter.com/) - Free static QR codes without an account; agents can generate verified and bulk QR codes.
 - [RemplirPDF](https://remplirpdf.fr/) - French rental document templates such as leases and rent receipts; agents can list the templates and open one in the online editor to fill it.
 - [Scholar Sidekick](https://scholar-sidekick.com/integrations/webmcp) - Seven citation tools: agents can verify citations and audit bibliographies.
