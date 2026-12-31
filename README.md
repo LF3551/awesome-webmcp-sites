@@ -94,7 +94,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Fever](https://feverup.com/) - Discover and book events and experiences; agents can search plans, toggle favorites and list cities.
 - [iQuota](https://iquota.io/es) - Independent hotels and holiday rentals in Spain; agents can search live availability and prices and read property details.
 - [NaCzarter](https://naczarter.pl/en/developers/webmcp) - Charter booking site; agents can search charters, get quotes and read charter details.
-- [NuboTrip](https://nubotrip.com/) - Agents can look up bilateral visa and official digital arrival card rules across 11 passports and 14 destinations, compare carrier roaming against 5G eSIM costs, convert currencies with DCC trap checks, and evaluate EU261, UK261, or US DOT flight delay compensation.
+- [NuboTrip](https://nubotrip.com/) - Agents can look up bilateral visa and arrival card rules across 14 destinations, compare carrier roaming vs 5G eSIM costs, convert currencies with DCC checks, and evaluate EU261/UK261/US DOT flight delay claims.
 
 ## Finance, jobs and business
 
