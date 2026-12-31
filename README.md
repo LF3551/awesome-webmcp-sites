@@ -119,6 +119,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Astronomer](https://www.astronomer.io/) - Managed Apache Airflow platform; agents can open the docs, book a demo and navigate the site.
 - [Awesome Open\* Catalog](https://awesomeopen.github.io/awesome-open/) - Catalog of software named Open; agents can search, inspect, arrange and compare projects and read the list's sections and items.
 - [Chainstack](https://chainstack.com/) - Blockchain infrastructure provider; agents can fetch site info and search its content.
+- [ChronoVM](https://chronovm.com/) - Bare-metal Linux microVM cloud for AI agents; agents can mint a 24-hour trial API key, run live benchmark demos, estimate swarm costs and fetch pricing and SDK docs.
 - [Cloudflare Developer Docs: WebMCP](https://developers.cloudflare.com/browser-run/features/webmcp/) - Cloudflare docs page about WebMCP in Browser Run; agents can search the docs.
 - [Customer.io](https://customer.io/) - Customer engagement platform; agents can open product pages and start a free trial.
 - [Fly.io](https://fly.io/) - App hosting on hardware-isolated VMs; agents can list resources, open the quickstart and navigate.
