@@ -109,6 +109,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Independent Insurance Agencies](https://independentinsuranceagencies.com/) - Directory of independent insurance agency offices in the US; agents can search offices by place and find and read state and town pages.
 - [Moon Catcher Wire](https://www.mooncatcherwire.com/) - Crypto news site; agents can read the current board of stories ranked by AI market-impact score, search stories, list topics and read Bitcoin signals.
 - [Nexus Link](https://nexuslink.gg/) - Software, websites and AI studio in Gozo, Malta; agents can inspect C2PA image credentials, fetch company details and list studio and Malta service packages.
+- [QuePlan.cl](https://queplan.cl/Comparar/Seguros-de-Salud) - Health insurance comparator in Chile; agents can set a household profile, filter by insurer, provider network or health system, sort and compare plans, create a shareable link and prepare a quote request.
 - [ROI.fyi](https://roi.fyi/) - Free financial calculators for loans, mortgages, retirement, taxes and investment returns; agents can run the page's calculator with their own inputs and read the answer with a shareable link.
 - [Settled Estate](https://settledestate.com/webmcp/) - Browser tools to search estate guidance and compare options for online wills.
 - [YubHub](https://yubhub.co/) - Live jobs from top employers pulled from careers pages; agents can search and browse jobs.
