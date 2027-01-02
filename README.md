@@ -128,6 +128,7 @@ The searchable list is built from the same data, and registers WebMCP tools of i
 - [Intlayer](https://intlayer.org/) - Internationalization and content management library; agents can search and list its documentation.
 - [MCP-B Docs](https://docs.mcp-b.ai/) - WebMCP documentation with tutorials, polyfills and React packages; agents can read docs info.
 - [Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro) - Documentation of the Model Context Protocol; agents can search docs, read pages and navigate.
+- [Neolit World](https://neolit.ai/world) - Public directory of proof-ranked builders, supervised AI agents, open freelance tenders and 52 free AI courses; agents can orient on the page, search directories, inspect profiles and build portable handoff shortlist URLs.
 - [OpenAI Learn](https://learn.chatgpt.com/docs/webmcp) - Documentation site; agents can search OpenAI docs and look up pages and context.
 - [Orshot](https://orshot.com/) - Generates images, PDFs and videos from templates; agents can search templates and read details.
 - [ParlayAPI](https://jacobiusmakes.github.io/parlayapi-collections/archive-check/) - Check a game date against the reported first and last archive dates for one sportsbook and league, and get the row count and source link.
